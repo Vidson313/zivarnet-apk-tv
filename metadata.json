@@ -1,0 +1,6 @@
+{
+  "name": "زیوارنت TV",
+  "description": "اپلیکیشن اختصاصی Google TV برای تماشای آنلاین و ناوبری آسان سایت zivarnet.top با ریموت کنترل تلویزیون",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

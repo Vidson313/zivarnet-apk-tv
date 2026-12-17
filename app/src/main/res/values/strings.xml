@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">زیوارنت TV</string>
+    <string name="mode_dpad_active">حالت حرکت هوشمند جهت‌نما فعال شد</string>
+    <string name="mode_cursor_active">حالت نشانگر ماوس مجازی فعال شد</string>
+    <string name="mode_hint_long_press">برای تغییر به نشانگر ماوس، دکمه تایید را نگه دارید</string>
+    <string name="error_title">خطا در اتصال به زیوارنت</string>
+    <string name="error_subtitle">لطفاً اتصال اینترنت تلویزیون را بررسی کرده و دوباره تلاش کنید.</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="action_go_home">صفحه اصلی سایت</string>
+    <string name="exit_dialog_title">خروج از زیوارنت TV</string>
+    <string name="exit_dialog_message">آیا می‌خواهید از برنامه خارج شوید؟</string>
+    <string name="action_exit">خروج از برنامه</string>
+    <string name="action_cancel">ادامه تماشا</string>
+    <string name="cd_error_icon">نماد خطای اتصال شبکه</string>
+    <string name="cd_loading_indicator">در حال بارگذاری صفحه</string>
+</resources>
